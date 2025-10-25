@@ -1,0 +1,450 @@
+[
+  {
+    "graph_id": 1,
+    "vertices": 8,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 65.0,
+      "execution_time_ms": 0.8782,
+      "operation_count": 24
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 65.0,
+      "execution_time_ms": 2.4571,
+      "operation_count": 16
+    }
+  },
+  {
+    "graph_id": 2,
+    "vertices": 10,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 223.0,
+      "execution_time_ms": 0.0601,
+      "operation_count": 30
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 223.0,
+      "execution_time_ms": 0.0596,
+      "operation_count": 20
+    }
+  },
+  {
+    "graph_id": 3,
+    "vertices": 9,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 88.0,
+      "execution_time_ms": 0.0506,
+      "operation_count": 27
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 88.0,
+      "execution_time_ms": 0.0472,
+      "operation_count": 18
+    }
+  },
+  {
+    "graph_id": 4,
+    "vertices": 9,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 82.0,
+      "execution_time_ms": 0.0312,
+      "operation_count": 27
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 82.0,
+      "execution_time_ms": 0.038,
+      "operation_count": 18
+    }
+  },
+  {
+    "graph_id": 5,
+    "vertices": 15,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 266.0,
+      "execution_time_ms": 0.0344,
+      "operation_count": 45
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 266.0,
+      "execution_time_ms": 0.0301,
+      "operation_count": 30
+    }
+  },
+  {
+    "graph_id": 6,
+    "vertices": 244,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 3120.0,
+      "execution_time_ms": 1.1699,
+      "operation_count": 732
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 3170.0,
+      "execution_time_ms": 0.7232,
+      "operation_count": 488
+    }
+  },
+  {
+    "graph_id": 7,
+    "vertices": 278,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 4220.0,
+      "execution_time_ms": 0.6164,
+      "operation_count": 834
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 4220.0,
+      "execution_time_ms": 0.624,
+      "operation_count": 556
+    }
+  },
+  {
+    "graph_id": 8,
+    "vertices": 250,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 3577.0,
+      "execution_time_ms": 0.4244,
+      "operation_count": 750
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 3653.0,
+      "execution_time_ms": 0.3892,
+      "operation_count": 500
+    }
+  },
+  {
+    "graph_id": 9,
+    "vertices": 271,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 4099.0,
+      "execution_time_ms": 0.2695,
+      "operation_count": 813
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 4099.0,
+      "execution_time_ms": 0.4033,
+      "operation_count": 542
+    }
+  },
+  {
+    "graph_id": 10,
+    "vertices": 281,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 4303.0,
+      "execution_time_ms": 0.2742,
+      "operation_count": 843
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 4303.0,
+      "execution_time_ms": 0.3857,
+      "operation_count": 562
+    }
+  },
+  {
+    "graph_id": 11,
+    "vertices": 199,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 2692.0,
+      "execution_time_ms": 0.2851,
+      "operation_count": 597
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 2692.0,
+      "execution_time_ms": 0.3904,
+      "operation_count": 398
+    }
+  },
+  {
+    "graph_id": 12,
+    "vertices": 207,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 3109.0,
+      "execution_time_ms": 0.2043,
+      "operation_count": 621
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 3109.0,
+      "execution_time_ms": 0.2678,
+      "operation_count": 414
+    }
+  },
+  {
+    "graph_id": 13,
+    "vertices": 273,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 4006.0,
+      "execution_time_ms": 0.399,
+      "operation_count": 819
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 4006.0,
+      "execution_time_ms": 0.5681,
+      "operation_count": 546
+    }
+  },
+  {
+    "graph_id": 14,
+    "vertices": 54,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 787.0,
+      "execution_time_ms": 0.0726,
+      "operation_count": 162
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 787.0,
+      "execution_time_ms": 0.1107,
+      "operation_count": 108
+    }
+  },
+  {
+    "graph_id": 15,
+    "vertices": 237,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 3736.0,
+      "execution_time_ms": 0.3261,
+      "operation_count": 711
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 3736.0,
+      "execution_time_ms": 0.8331,
+      "operation_count": 474
+    }
+  },
+  {
+    "graph_id": 16,
+    "vertices": 836,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 11644.0,
+      "execution_time_ms": 0.907,
+      "operation_count": 2508
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 11678.0,
+      "execution_time_ms": 1.3528,
+      "operation_count": 1672
+    }
+  },
+  {
+    "graph_id": 17,
+    "vertices": 710,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 10689.0,
+      "execution_time_ms": 1.0565,
+      "operation_count": 2130
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 10689.0,
+      "execution_time_ms": 1.0389,
+      "operation_count": 1420
+    }
+  },
+  {
+    "graph_id": 18,
+    "vertices": 616,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 9078.0,
+      "execution_time_ms": 0.7104,
+      "operation_count": 1848
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 9078.0,
+      "execution_time_ms": 0.7801,
+      "operation_count": 1232
+    }
+  },
+  {
+    "graph_id": 19,
+    "vertices": 953,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 13643.0,
+      "execution_time_ms": 0.7581,
+      "operation_count": 2859
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 13643.0,
+      "execution_time_ms": 0.9624,
+      "operation_count": 1906
+    }
+  },
+  {
+    "graph_id": 20,
+    "vertices": 851,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 12095.0,
+      "execution_time_ms": 0.8249,
+      "operation_count": 2553
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 12095.0,
+      "execution_time_ms": 0.7394,
+      "operation_count": 1702
+    }
+  },
+  {
+    "graph_id": 21,
+    "vertices": 567,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 8125.0,
+      "execution_time_ms": 0.4682,
+      "operation_count": 1701
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 8186.0,
+      "execution_time_ms": 0.4719,
+      "operation_count": 1134
+    }
+  },
+  {
+    "graph_id": 22,
+    "vertices": 433,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 6040.0,
+      "execution_time_ms": 0.3888,
+      "operation_count": 1299
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 6040.0,
+      "execution_time_ms": 0.3872,
+      "operation_count": 866
+    }
+  },
+  {
+    "graph_id": 23,
+    "vertices": 991,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 14323.0,
+      "execution_time_ms": 0.6909,
+      "operation_count": 2973
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 14323.0,
+      "execution_time_ms": 0.9156,
+      "operation_count": 1982
+    }
+  },
+  {
+    "graph_id": 24,
+    "vertices": 828,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 12411.0,
+      "execution_time_ms": 1.0219,
+      "operation_count": 2484
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 12411.0,
+      "execution_time_ms": 0.5677,
+      "operation_count": 1656
+    }
+  },
+  {
+    "graph_id": 25,
+    "vertices": 616,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 8463.0,
+      "execution_time_ms": 0.6133,
+      "operation_count": 1848
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 8463.0,
+      "execution_time_ms": 0.9694,
+      "operation_count": 1232
+    }
+  },
+  {
+    "graph_id": 26,
+    "vertices": 1657,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 29388.0,
+      "execution_time_ms": 0.8121,
+      "operation_count": 4971
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 30476.0,
+      "execution_time_ms": 1.1789,
+      "operation_count": 3314
+    }
+  },
+  {
+    "graph_id": 27,
+    "vertices": 1165,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 18095.0,
+      "execution_time_ms": 0.5727,
+      "operation_count": 3495
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 18181.0,
+      "execution_time_ms": 0.8456,
+      "operation_count": 2330
+    }
+  },
+  {
+    "graph_id": 28,
+    "vertices": 1420,
+    "Prim": {
+      "algorithm": "Prim",
+      "total_cost": 23847.0,
+      "execution_time_ms": 0.5093,
+      "operation_count": 4260
+    },
+    "Kruskal": {
+      "algorithm": "Kruskal",
+      "total_cost": 24204.0,
+      "execution_time_ms": 1.1555,
+      "operation_count": 2840
+    }
+  }
+]
